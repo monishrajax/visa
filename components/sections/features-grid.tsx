@@ -117,6 +117,7 @@ const features = [
       </div>
     ),
   },
+  
   {
     icon: Lock,
     title: "Secure Data Handling",
